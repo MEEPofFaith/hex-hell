@@ -1,0 +1,51 @@
+Contemplation
+<Memory("tmiiUY")>
+Stealthy Reflection
+Numerical Reflection: -1
+Inequality Distillation
+{ // Holding shift: Reset
+    Numerical Reflection: 0
+    Resonance Gambit
+    Contemplation
+    <Reset to 0.>
+    Send Thought
+}
+{ // TP to next.
+    Gemini Decomposition
+    Resonance Purification
+    Gemini Decomposition
+    Long Purification
+    Reading Purification (text)
+    Contemplation
+    <Propery>
+    Observation Purification
+    Gemini Decomposition
+    Length Purification
+    Gemini Decomposition
+    Reading Purification (text)
+    Long Purification
+    Contemplation
+    <Bindstone >
+    Contemplation
+    </>
+    // Stack: Mem, Index, IText, [Vec], Len, ILen, "Bindstone ", "/"
+    Numerical Reflection: 2197
+    Swindler's Gambit
+    // Stack: Mem, Len, Index, [Vec], "Bindstone ", IText, "/", ILen
+    Additive Distillation
+    Additive Distillation
+    Additive Distillation
+    Send Thought
+    // Stack: Mem, Len, Index, [Vec]
+    Prospector's Gambit
+    Selection Distillation
+    Contemplation
+    <GBlink Teleport>
+    Hermes' Gambit
+    Incrementation Purification
+    Jester's Gambit
+    Modulus Distillation
+    Resonance Gambit
+}
+Augur's Exaltation
+Hermes' Gambit
