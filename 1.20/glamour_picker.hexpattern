@@ -1,0 +1,72 @@
+Contemplation
+<Glamor Dict>
+Mind's Reflection
+Tool Purification
+Undertaker's Gambit
+Detective's Purification
+Locator's Distillation
+{
+    Bookkeeper's Gambit: v
+    Contemplation
+    <Glamor Dict>
+    Mind's Reflection
+    Accessory Purification
+    Undertaker's Gambit
+    Detective's Purification
+    Locator's Distillation
+}
+Coalescing Gambit
+Gemini Decomposition
+Nullary Reflection
+Inequality Distillation
+Contemplation
+<"Not holding a glamourable item!">
+Ma'at's Gambit
+// Stack: List of concepts
+Soroban Gambit
+{
+    Soroban Reflection
+    // Stack: Concept, Index
+    {
+        Contemplation
+        Bookkeeper's Gambit: -
+        Jester's Gambit
+        Hermes' Gambit
+    }
+    Numerical Reflection: 1
+    Rotation Gambit
+    Surgeon's Exaltation
+    Jester's Gambit
+    Reading Purification (text)
+    Intent Button
+}
+Thoth's Gambit: 0
+{ // Run the glamouring
+    // Stack: Item, Target
+    Jester's Gambit
+    Glamour Purification
+    // Stack: Target, Current
+    Retention Gambit: Minimus
+    {
+        Numerical Reflection: 8
+        Subtractive Distillation
+    }
+    Helios' Gambit
+    Subtractive Distillation
+    {
+        Contemplation
+        Bookkeeper's Gambit: -
+        {
+            Caster's Glamour
+        }
+        Kitkat's Gambit
+    }
+    Numerical Reflection: 1
+    Rotation Gambit
+    Surgeon's Exaltation
+    Lani's Gambit
+}
+Jester's Gambit
+Contemplation
+<"Glamour Selection">
+Manifest Radial Menu
