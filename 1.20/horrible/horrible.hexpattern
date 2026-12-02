@@ -1,1 +1,55 @@
 // Stack: Depth #
+Contemplation
+<Starting Angles>
+Numerical Reflection: 0
+Rotation Gambit
+Nullary Reflection
+Ranger's Exaltation // Use ranger's to trick Anubis into executing something some number of times.
+{
+    Bookkeeper's Gambit: v
+    // Stack: Part
+    Gemini Decomposition
+    Gemini Decomposition
+    Retrograde Purification
+    {
+        Numerical Reflection: 3
+        Additive Distillation
+    }
+    Thoth's Gambit: 0 // I LOVE 1.21 THOTH
+    Jester's Gambit
+    // Stack: Part, traP, R
+    Prospector's Gambit
+    {
+        Numerical Reflection: 2
+        Subtractive Distillation
+    }
+    Thoth's Gambit: 0
+    Additive Distillation
+    // Stack: Part, traP, RO
+    Prospector's Gambit
+    Additive Distillation
+    // Stack: Part, traP, ROY
+    Bubbling Gambit
+    Prospector's Gambit
+    {
+        Numerical Reflection: 2
+        Additive Distillation
+    }
+    Thoth's Gambit: 0
+    // Stack: traP, Part, ROYG
+    Prospector's Gambit
+    Additive Distillation
+    // Stack: traP, Part, ROYGB
+    Jester's Gambit
+    Additive Distillation
+    // Stack: traP, ROYGBI
+    Jester's Gambit
+    {
+        Numerical Reflection: 2
+        Additive Distillation
+    }
+    Thoth's Gambit: 0
+    Additive Distillation
+}
+Jester's Gambit
+Anubis' Gambit
