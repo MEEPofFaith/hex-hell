@@ -1,0 +1,118 @@
+// Validate casting conditions
+Plane Reflection
+Contemplation
+<minecraft:the_nether>
+Equality Distillation
+Contemplation
+<"Why are you using this outside the nether?">
+Ma'at's Gambit
+Mind's Reflection
+Compass' Purification II
+Coordinate Purification: Y
+Numerical Reflection: 0
+Numerical Reflection: 20
+Numerical Reflection: 3
+Range Exaltation
+Contemplation
+<"Outside of range">
+Ma'at's Gambit
+// Position
+Mind's Reflection
+Compass' Purification II
+Numerical Reflection: 16
+Rounding Distillation
+Numerical Reflection: 15
+Coordinate Distillation: Y
+Numerical Reflection: 0.5
+Additive Distillation
+Numerical Reflection: 0
+{
+    Get Splinter Location
+    Contemplation
+    Bookkeeper's Gambit: -
+    // Stack: Pos, Dir
+    <2 [0 1 0 1 0 0 1 0 1 0 1]>
+    // Stack: Pos, Dir, Pos, Dir, Pos, Pos, Dir, Pos, Dir, Pos, Dir, Pos, Dir
+    Vector Reflection +Y
+    Dioscuri Gambit
+    Division Distillation
+    Numerical Reflection: 2
+    Multiplicative Distillation
+    Additive Distillation
+    Additive Distillation
+    Numerical Reflection: 4
+    Multiplicative Distillation
+    Additive Distillation
+    Rotation Gambit II
+    // Stack:  Pos, Dir, Pos, Dir, Pos, Pos, Dir, Pos, Dir, P1, Pos, Dir
+    Vector Reflection -Y
+    Undertaker's Gambit
+    Division Distillation
+    Numerical Reflection: 2
+    Multiplicative Distillation
+    Additive Distillation
+    Numerical Reflection: 4
+    Multiplicative Distillation
+    Additive Distillation
+    // Stack: Pos, Dir, Pos, Dir, Pos, Pos, Dir, P1, P2
+    Box Region
+    Region Projection
+    {
+        Gemini Decomposition
+        Sorter's Purification
+        Contemplation
+        <Ancient Debris>
+        Equality Distillation
+        {
+            Contemplation
+            <View>
+            Jester's Gambit
+            Absorb
+        }
+        Helios' Gambit
+    }
+    Region Thoth
+    Bookkeeper's Gambit: v
+    // Stack:  Pos, Dir, Pos, Dir, Pos, Pos, Dir
+    Numerical Reflection: 4
+    Multiplicative Distillation
+    Vector Reflection -Y
+    Additive Distillation
+    Additive Distillation
+    Box Region
+    Rotation Gambit II
+    // Stack: Pos, Dir, Reg, Pos, Dir
+    Contemplation
+    <+Y, -Y>
+    {
+        Undertaker's Gambit
+        Division Distillation
+        Numerical Reflection: 4
+        Multiplicative Distillation
+        Additive Distillation
+        Additive Distillation
+        Additive Distillation
+    }
+    Thoth's Gambit: 2
+    Flock's Disintegration
+    Box Region
+    Region Union
+    Annihilate Region
+    Telepathic Reflection
+    Numerical Reflection: -1
+    Inequality Distillation
+    Acheron's Gambit
+    Numerical Reflection: 5
+    Multiplicative Distillation
+    Additive Distillation
+    Numerical Reflection: 1
+    Renew Splinter
+}
+Numerical Reflection: 2
+Mind's Reflection
+Sextant Decomposition
+Bookkeeper's Gambit: v-
+Yaw Purification
+Axial Purification
+Surgeon's Exaltation
+Manifest Splinter
