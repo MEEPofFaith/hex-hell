@@ -16,21 +16,33 @@ Coalescing Gambit
 Bookkeeper's Gambit: v-
 
 Flock's Disintegration
+// Stack: [args], [arg counts], [hex]
 Numerical Reflection: 2
-Fisherman's Gambit II
+Reflecting Gambit
+Dioscuri Gambit
+// Stack: [hex], [arg counts], [args], [arg counts], [args]
 Length Purification
-Rotation Gambit
-Undertaker's Gambit
-Flock's Disintegration
-Numerical Reflection: 3
-Range Exaltation
+Locator's Distillation
+Numerical Reflection: -1
+Inequality Distillation
 {
-    Contemplation
-    Long Purification
+    Bookkeeper's Gambit: v
+    {
+        Long Purification
+        Scrivener's Purification
+    }
     Thoth's Gambit: 0
-    Scrivener's Purification
+    {
+        Contemplation
+        <" or ">
+        Jester's Gambit
+        Additive Distillation
+        Additive Distillation
+    }
+    Jester's Gambit
+    Apep's Gambit
     Contemplation
-    <"Expected between ">
+    <"Expected ">
     Jester's Gambit
     Additive Distillation
     Contemplation
@@ -41,5 +53,5 @@ Range Exaltation
     Ma'at's Gambit
 }
 Selene's Gambit
-Bookkeeper's Gambit: v
+Bookkeeper's Gambit: v-
 Hermes' Gambit
