@@ -1,0 +1,89 @@
+// Stack: [x, y, z, dim?]
+Numerical Reflection: 3
+Separation Gambit
+// Stack: [x, y, z], [dim?]
+Jester's Gambit
+Contemplation
+Input Purification
+Thoth's Gambit: 0
+Vector Purification
+Jester's Gambit
+Gemini Decomposition
+Augur's Purification
+{
+    Flock's Disintegration
+    // Stack: Pos, dim
+    Contemplation
+    <[minecraft:overworld, minecraft:the_nether, minecraft:the_end, oneironaut:noosphere]>
+    {
+        Scrivener's Purification
+        Contemplation
+        Bookkeeper's Gambit: -
+        Equality Distillation
+    }
+    Numerical Reflection: 2
+    Numerical Reflection: 3
+    Fisherman's Gambit II
+    Surgeon's Exaltation
+    Refinement Distillation
+    Gemini Decomposition
+    Augur's Purification
+    { // Is valid -> Try tp
+        Numerical Reflection: 0
+        Selection Distillation
+        Bookkeeper's Gambit: v-
+        // Stack: Pos, Imprint
+        Spatial Reflection
+        Prospector's Gambit
+        Inequality Distillation
+        { // Target is other dimension. Execute teleport.
+            {
+                // Stack: Pos, Imprint, Jump
+                {
+                    Mind's Reflection
+                    Contemplation
+                    <Slow Falling>
+                    {
+                        Cleanse Status
+                    }
+                    Athena's Gambit
+                    Sekhmet' Gambit: 0
+                    Contemplation
+                }
+                Geb's Gambit: 3
+                Integration Distillation
+                Jester's Gambit
+                Integration Distillation
+                Numerical Reflection: 5
+                Enqueue
+                Bookkeeper's Gambit: v
+                Mind's Reflection
+                Jester's Gambit
+                Noetic Gateway
+                Janus' Gambit
+            }
+            Iris' Gambit
+        }
+        Contemplation // Same dim. Skip.
+        Bookkeeper's Gambit: v
+        Augur's Exaltation
+        Hermes' Gambit
+    }
+    { // Invalid -> Warn
+        Bookkeeper's Gambit: v
+        Contemplation
+        <" is not a valid dimension!">
+        Send Thought
+        Hallucinate Click
+        Janus' Gambit
+    }
+    Augur's Exaltation
+    Hermes' Gambit
+}
+Contemplation
+Bookkeeper's Gambit: v
+Augur's Exaltation
+Hermes' Gambit
+Contemplation
+<GBlink Hex>
+Hermes' Gambit
