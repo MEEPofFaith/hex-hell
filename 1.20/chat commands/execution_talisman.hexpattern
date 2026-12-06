@@ -28,7 +28,7 @@ Inequality Distillation
 {
     Bookkeeper's Gambit: v
     {
-        Long Purification
+        Long Purification // Truncate decimals
         Scrivener's Purification
     }
     Thoth's Gambit: 0
@@ -54,4 +54,5 @@ Inequality Distillation
 }
 Selene's Gambit
 Bookkeeper's Gambit: v-
+Jester's Gambit
 Hermes' Gambit

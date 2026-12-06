@@ -1,3 +1,4 @@
+// argc = 3 or 4
 // Stack: [x, y, z, dim?]
 Numerical Reflection: 3
 Separation Gambit
