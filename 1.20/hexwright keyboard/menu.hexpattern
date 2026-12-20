@@ -1,0 +1,79 @@
+// Menu Setup
+// 
+{
+    Contemplation
+    Bookkeeper's Gambit: -
+    // [patt]
+    Contemplation
+    <"abcdefghijklmnopqrstuvwxyz ._">
+    Blank Reflection
+    Separation Distillation
+    Numerical Reflection: 1
+    Prospector's Gambit
+    Length Purification
+    Decrementation Purification
+    Selection Exaltation
+    // Stack: [patt], [chars]
+    { // Inner stack: string
+        {
+            Contemplation
+            Bookkeeper's Gambit: -
+            Muninn's Reflection
+            Hermes' Gambit
+        }
+        Numerical Reflection: 1
+        Numerical Reflection: 2
+        Fisherman's Gambit II
+        Surgeon's Exaltation
+        Jester's Gambit
+        True Reflection
+        Case Distillation
+        Intent Button
+    }
+    Thoth's Gambit: 0
+    Jester's Gambit
+    Speaker's Decomposition
+    Bookkeeper's Gambit: v
+    {
+        Contemplation
+        <dirs-str dict>
+        Jester's Gambit
+        Locator's Distillation
+    }
+    Thoth's Gambit: 0
+    Contemplation
+    Additive Distillation
+    Jester's Gambit
+    Apep's Gambit
+    Jester's Gambit
+    // Add backspace
+    Prospector's Gambit
+    Length Purification
+    { // Length > 0 -> True
+        {
+            Nullary Reflection
+            Muninn's Reflection
+            Hermes' Gambit
+        }
+        Contemplation
+        <BACKSPACE>
+        Intent Button
+        Integration Distillation
+    }
+    Helios' Gambit
+    // Add END
+    {
+        Nullary Reflection
+    }
+    Contemplation
+    <END>
+    Intent Button
+    Integration Distillation
+    Jester's Gambit
+    Numerical Reflection: 3
+    Manifest Grid Menu
+}
+Numerical Reflection: 1
+Numerical Reflection: 2
+Fisherman's Gambit II
+Surgeon's Exaltation
