@@ -1,38 +1,49 @@
 // Stack: Item, Item
 Chronicler's Purification
-False Reflection
-Case Distillation
-Blank Reflection
-Separation Distillation
-Numerical Reflection: 1
-Producer's Purification
-Length Purification
-Decrementation Purification
-Selection Exaltation
-{ // Stack: char
-    Contemplation
-    <Property> // char-dir dict
-    Observation Purification
-    Prospector's Gambit
-    Locator's Distillation
-    {
+// Stack: Item, String|[String]
+Gemini Decomposition
+Vacant Reflection
+Similarity Distillation
+Contemplation // If not a list, make it a list.
+Single's Purification
+Selene's Gambit
+// Stack: Item, [String]
+{
+    False Reflection
+    Case Distillation
+    Blank Reflection
+    Separation Distillation
+    Numerical Reflection: 1
+    Producer's Purification
+    Length Purification
+    Decrementation Purification
+    Selection Exaltation
+    { // Inner stack: char
         Contemplation
-        <"Invalid Char: ">
-        Jester's Gambit
-        Additive Distillation
-        False Reflection
-        Jester's Gambit
-        Ma'at's Gambit
+        <Property> // char-dir dict
+        Observation Purification
+        Prospector's Gambit
+        Locator's Distillation
+        {
+            Contemplation
+            <"Invalid Char: ">
+            Jester's Gambit
+            Additive Distillation
+            False Reflection
+            Jester's Gambit
+            Ma'at's Gambit
+        }
+        Coalescing Gambit
+        Bookkeeper's Gambit: v-
+        Chirographer's Purification
+        Flock's Disintegration
     }
-    Coalescing Gambit
-    Bookkeeper's Gambit: v-
-    Chirographer's Purification
-    Flock's Disintegration
+    Thoth's Gambit: 0
+    Contemplation
+    <Header>
+    Jester's Gambit
+    Additive Distillation
+    Calligrapher's Purification
 }
 Thoth's Gambit: 0
-Contemplation
-<Header>
-Jester's Gambit
-Additive Distillation
-Calligrapher's Purification
 Chronicler's Gambit

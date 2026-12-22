@@ -1,0 +1,111 @@
+// Stack: Item, Item
+Chronicler's Purification
+// Stack: Item, Pattern|[Pattern]
+Gemini Decomposition
+Vacant Reflection
+Similarity Distillation
+Contemplation // If not a list, make it a list.
+Single's Purification
+Selene's Gambit
+// Stack: Item, [Pattern]
+{ // Inner Stack: Pattern
+    Gemini Decomposition
+    Gemini Decomposition
+    Chirographer's Purification
+    Huginn's Gambit // Possible stack size concerns
+    Muninn's Reflection
+    Length Purification
+    Numerical Reflection: 3
+    Modulus Distillation
+    Numerical Reflection: 0
+    Equality Distillation
+    Jester's Gambit
+    Contemplation
+    <"'s length is not a multiple of 3.">
+    Additive Distillation
+    Ma'at's Gambit
+    // Convert to segments.
+    Vacant Reflection
+    { // Stack: [], Dir, Index
+        Incrementation Purification
+        Numerical Reflection: 3
+        Modulus Distillation
+        {
+            Numerical Reflection: 3
+            Flock's Gambit
+            Calligrapher's Purification
+            Integration Distillation
+        }
+        Selene's Gambit
+    }
+    Muninn's Reflection
+    Ra's Gambit
+    // Validate has the header
+    // Stack: pattern, [pattern]
+    Speaker's Decomposition
+    Contemplation
+    <Header Pattern>
+    Equality Distillation
+    Rotation Gambit
+    Scrivener's Purification
+    Contemplation
+    <" is missing the header [pattern]">
+    Additive Distillation
+    Ma'at's Gambit
+    // Convert to string
+    // Stack: [pattern]
+    False Reflection
+    Blank Reflection
+    { // Stack: bool, str, pat
+        Rotation Gambit // Last segment was marked as symbol header.
+        {
+            Chirographer's Purification
+            Contemplation
+            <Symbol Header (list)>
+            Jester's Gambit
+            Additive Distillation
+            Calligrapher's Purification
+        }
+        Helios' Gambit
+        Gemini Decomposition
+        Contemplation
+        <Symbol Header (pattern)>
+        Equality Distillation
+        { // Is symbol header
+            Bookkeeper's Gambit: v
+            True Reflection
+        }
+        { // Is not symbol header
+            Contemplation
+            <Dirs-Char Dict Property>
+            Observation Purification
+            Prospector's Gambit
+            Locator's Distillation
+            {
+                Scrivener's Purification
+                Contemplation
+                <"Invalid Char: ">
+                False Reflection
+                Reflecting Gambit
+                Additive Distillation
+                Ma'at's Gambit
+            }
+            Coalescing Distillation
+            Bookkeeper's Gambit: v-
+            Additive Distillation
+            False Reflection
+        }
+        Augur's Exaltation
+        Hermes' Gambit
+        Jester's Gambit
+    }
+    Geb's Gambit: 3
+    Anubis' Gambit
+    Jester's Gambit
+    Negation Purification
+    Contemplation
+    <"Unresolved Symbol Header">
+    Ma'at's Gambit
+}
+Thoth's Gambit: 0
+Chronicler's Gambit
