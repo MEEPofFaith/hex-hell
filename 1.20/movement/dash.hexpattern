@@ -3,16 +3,30 @@ Peacock's Gambit
 {
     False Reflection
     Peacock's Gambit
-    // Play Sound
-    Contemplation
-    <Sound>
+    // Play Sounds
     Mind's Reflection
     Compass' Purification II
-    Numerical Reflection: 1
-    Numerical Reflection: 0.875
-    Numerical Reflection: 1.125
-    Entropy Distillation
-    Play Sound
+    Gemini Decomposition
+    Ambit Purification
+    {
+        Numerical Reflection: 1
+        {
+            <Sounds>
+        }
+        {
+            Rotation Gambit II
+            Numerical Reflection: 0.875
+            Numerical Reflection: 1.125
+            Entropy Distillation
+            Play Sound
+        }
+        Thoth's Gambit: 2
+        Bookkeeper's Gambit: v
+    }
+    Contemplation
+    Bookkeeper's Gambit: v
+    Augur's Exaltation
+    Hermes' Gambit
     // Backwards Particles
     Contemplation
     <Particle>
@@ -25,42 +39,47 @@ Peacock's Gambit
     Vector Reflection +Y
     Multiplicative Distillation
     Additive Distillation
-    Numerical Reflection: 20
+    Gemini Decomposition
+    Ambit Purification
     {
-        // https://math.stackexchange.com/questions/56784/generate-a-random-direction-within-a-cone
-        Mind's Reflection
-        Alidade's Purification
-        Reflection Purification // Axis
-        Mind's Reflection
-        Theodolite's Purification // U
-        Dioscuri Gambit
-        Division Distillation // V
-        // Stack: Paricle, Pos, Axis, U, V
-        Circle's Reflection
-        Entropy Purification
-        Arc's Reflection
-        Subtractive Distillation // ϕ
-        Undertaker's Gambit
-        Sine Purification
-        Multiplicative Distillation
-        Rotation Gambit II
-        Cosine Purification
-        Multiplicative Distillation
-        Additive Distillation
-        // Stack: Particle, Pos, Axis, (Ucosϕ + Vsinϕ)
-        Contemplation
-        <pi/6>
-        Entropy Purification // theta
-        Undertaker's Gambit
-        Sine Purification
-        Multiplicative Distillation
-        Rotation Gambit II
-        Cosine Purification
-        Multiplicative Distillation
-        Additive Distillation
-        Conjure Particle
+        Numerical Reflection: 20
+        {
+            // https://math.stackexchange.com/questions/56784/generate-a-random-direction-within-a-cone
+            Mind's Reflection
+            Alidade's Purification
+            Reflection Purification // Axis
+            Mind's Reflection
+            Theodolite's Purification // U
+            Dioscuri Gambit
+            Division Distillation // V
+            // Stack: Paricle, Pos, Axis, U, V
+            Circle's Reflection
+            Entropy Purification
+            Arc's Reflection
+            Subtractive Distillation // ϕ
+            Undertaker's Gambit
+            Sine Purification
+            Multiplicative Distillation
+            Rotation Gambit II
+            Cosine Purification
+            Multiplicative Distillation
+            Additive Distillation
+            // Stack: Particle, Pos, Axis, (Ucosϕ + Vsinϕ)
+            Contemplation
+            <pi/6>
+            Entropy Purification // theta
+            Undertaker's Gambit
+            Sine Purification
+            Multiplicative Distillation
+            Rotation Gambit II
+            Cosine Purification
+            Multiplicative Distillation
+            Additive Distillation
+            Conjure Particle
+        }
+        Kitkat's Gambit
     }
-    Kitkat's Gambit
+    Helios' Gambit
     Bookkeeper's Gambit: vv
     // Dash
     Mind's Reflection
@@ -115,12 +134,17 @@ Peacock's Gambit
             Bubbling Gambit
             Vector Exaltation
             Additive Distillation
-            Mind's Reflection
-            Pace Purification
-            Reflection Purification
-            Numerical Reflection: 2
-            Division Distillation
-            Conjure Particle
+            Gemini Decomposition
+            Ambit Purification
+            {
+                Mind's Reflection
+                Pace Purification
+                Reflection Purification
+                Numerical Reflection: 2
+                Division Distillation
+                Conjure Particle
+            }
+            Helios' Gambit
         }
         Kitkat's Gambit
         Janus' Gambit
